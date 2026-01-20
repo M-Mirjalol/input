@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.wrapper{
+    line-height:35px;
+}
+.sarlavha{
+    text-align: center;
+    color: rgb(173, 87, 176);
+}
+.sarlavha2{
+    color: rgb(173, 87, 176);
+}
+.hero{
+    border: 2px solid rgb(248, 110, 110);
+    border-radius: 5px;
+    background: rgb(255, 233, 233);
+    width: 980px;
+    height: 30px;
+}
+.header{
+    border: 2px solid rgb(248, 110, 110);
+    border-radius: 5px;
+    background: rgb(255, 233, 233);
+    width: 488px;
+    height: 30px;
+    
+}
+.heros{
+    border:2px solid rgb(248,110,110);
+    background: rgb(255, 233, 233);
+    border-radius: 5px;
+    width: 980px;
+    height: 100px;
+}
+.hero2{
+    border: 2px solid rgb(248, 110, 110);
+    background: rgb(255, 233, 233);
+    border-radius: 5px;
+    width: 980px;
+    height: 30px;
+}
+.btn{
+    color: #ffffff;
+    background: rgb(63, 82, 255);
+    border-radius: 5px;
+    border:2px solid rgb(63, 165, 255);
+    height: 30px;
+    width: 70px;
+}
